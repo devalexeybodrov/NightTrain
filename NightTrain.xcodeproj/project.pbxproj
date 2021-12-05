@@ -11,6 +11,7 @@
 		3BF5331F2DE2F9D4FCE98FD3 /* DeparturesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0A082333758A5C225BDF3F9 /* DeparturesViewModel.swift */; };
 		5A3E42F5E0AFE6596837196D /* DeparturesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEFD0DA389B709883FD31054 /* DeparturesTests.swift */; };
 		74E66C27F4EDB8B9452284E2 /* Train.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABF08D8CC630E32A48A34A90 /* Train.swift */; };
+		B750A63CC77EF08F807D479F /* SeatsController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 331078271CF3909BB37B04FE /* SeatsController.swift */; };
 		C4D66101EF792AEF2E9EAEC2 /* DeparturesController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B865E069DD9DC4DA4F9E5659 /* DeparturesController.swift */; };
 		E5DFBBB6D978FD42624357C0 /* DepartureCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6940622E586C330DABA11F84 /* DepartureCell.swift */; };
 /* End PBXBuildFile section */
@@ -26,6 +27,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		331078271CF3909BB37B04FE /* SeatsController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeatsController.swift; sourceTree = "<group>"; };
 		3EB3678F211E0D045208B37A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		6940622E586C330DABA11F84 /* DepartureCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DepartureCell.swift; sourceTree = "<group>"; };
 		9A4B5E07D3CB7EC2F4B9E4EE /* NightTrain.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = NightTrain.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -55,6 +57,7 @@
 				B865E069DD9DC4DA4F9E5659 /* DeparturesController.swift */,
 				D0A082333758A5C225BDF3F9 /* DeparturesViewModel.swift */,
 				3EB3678F211E0D045208B37A /* Info.plist */,
+				331078271CF3909BB37B04FE /* SeatsController.swift */,
 				ABF08D8CC630E32A48A34A90 /* Train.swift */,
 			);
 			path = App;
@@ -155,6 +158,7 @@
 				E5DFBBB6D978FD42624357C0 /* DepartureCell.swift in Sources */,
 				C4D66101EF792AEF2E9EAEC2 /* DeparturesController.swift in Sources */,
 				3BF5331F2DE2F9D4FCE98FD3 /* DeparturesViewModel.swift in Sources */,
+				B750A63CC77EF08F807D479F /* SeatsController.swift in Sources */,
 				74E66C27F4EDB8B9452284E2 /* Train.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
