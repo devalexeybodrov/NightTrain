@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		1BA9D6A4AC29C539C2EF747C /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF25727CE3E0A26AF9C929EB /* AppDelegate.swift */; };
 		3BF5331F2DE2F9D4FCE98FD3 /* DeparturesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0A082333758A5C225BDF3F9 /* DeparturesViewModel.swift */; };
+		41E4F011BE6232F2DA19315A /* TripCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5386CF7EACEB7BEEE030278 /* TripCoordinator.swift */; };
 		5A3E42F5E0AFE6596837196D /* DeparturesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEFD0DA389B709883FD31054 /* DeparturesTests.swift */; };
 		74E66C27F4EDB8B9452284E2 /* Train.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABF08D8CC630E32A48A34A90 /* Train.swift */; };
 		B750A63CC77EF08F807D479F /* SeatsController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 331078271CF3909BB37B04FE /* SeatsController.swift */; };
@@ -33,6 +34,7 @@
 		9A4B5E07D3CB7EC2F4B9E4EE /* NightTrain.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = NightTrain.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		ABF08D8CC630E32A48A34A90 /* Train.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Train.swift; sourceTree = "<group>"; };
 		B865E069DD9DC4DA4F9E5659 /* DeparturesController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeparturesController.swift; sourceTree = "<group>"; };
+		C5386CF7EACEB7BEEE030278 /* TripCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripCoordinator.swift; sourceTree = "<group>"; };
 		D0A082333758A5C225BDF3F9 /* DeparturesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeparturesViewModel.swift; sourceTree = "<group>"; };
 		DEFD0DA389B709883FD31054 /* DeparturesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeparturesTests.swift; sourceTree = "<group>"; };
 		DF25727CE3E0A26AF9C929EB /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
@@ -59,6 +61,7 @@
 				3EB3678F211E0D045208B37A /* Info.plist */,
 				331078271CF3909BB37B04FE /* SeatsController.swift */,
 				ABF08D8CC630E32A48A34A90 /* Train.swift */,
+				C5386CF7EACEB7BEEE030278 /* TripCoordinator.swift */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -160,6 +163,7 @@
 				3BF5331F2DE2F9D4FCE98FD3 /* DeparturesViewModel.swift in Sources */,
 				B750A63CC77EF08F807D479F /* SeatsController.swift in Sources */,
 				74E66C27F4EDB8B9452284E2 /* Train.swift in Sources */,
+				41E4F011BE6232F2DA19315A /* TripCoordinator.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
