@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		16EAD1A8B3F1ED4358F9F118 /* TripTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 731473542ECB7BA71FC2C9FD /* TripTests.swift */; };
 		1BA9D6A4AC29C539C2EF747C /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF25727CE3E0A26AF9C929EB /* AppDelegate.swift */; };
 		3BF5331F2DE2F9D4FCE98FD3 /* DeparturesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0A082333758A5C225BDF3F9 /* DeparturesViewModel.swift */; };
 		41E4F011BE6232F2DA19315A /* TripCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5386CF7EACEB7BEEE030278 /* TripCoordinator.swift */; };
@@ -31,6 +32,7 @@
 		331078271CF3909BB37B04FE /* SeatsController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeatsController.swift; sourceTree = "<group>"; };
 		3EB3678F211E0D045208B37A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		6940622E586C330DABA11F84 /* DepartureCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DepartureCell.swift; sourceTree = "<group>"; };
+		731473542ECB7BA71FC2C9FD /* TripTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripTests.swift; sourceTree = "<group>"; };
 		9A4B5E07D3CB7EC2F4B9E4EE /* NightTrain.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = NightTrain.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		ABF08D8CC630E32A48A34A90 /* Train.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Train.swift; sourceTree = "<group>"; };
 		B865E069DD9DC4DA4F9E5659 /* DeparturesController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeparturesController.swift; sourceTree = "<group>"; };
@@ -79,6 +81,7 @@
 			isa = PBXGroup;
 			children = (
 				DEFD0DA389B709883FD31054 /* DeparturesTests.swift */,
+				731473542ECB7BA71FC2C9FD /* TripTests.swift */,
 			);
 			path = Tests;
 			sourceTree = "<group>";
@@ -172,6 +175,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				5A3E42F5E0AFE6596837196D /* DeparturesTests.swift in Sources */,
+				16EAD1A8B3F1ED4358F9F118 /* TripTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
