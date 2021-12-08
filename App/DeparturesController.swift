@@ -27,6 +27,10 @@ final class DeparturesController: UITableViewController {
         "From Munich  ·  Tonight"
     }
 
+    override func tableView(_: UITableView, titleForFooterInSection _: Int) -> String? {
+        viewModel.summary
+    }
+
     override func tableView(_: UITableView, numberOfRowsInSection _: Int) -> Int {
         viewModel.trains.count
     }

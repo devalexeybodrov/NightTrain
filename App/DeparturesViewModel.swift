@@ -15,6 +15,14 @@ final class DeparturesViewModel {
         self.trains = trains
     }
 
+    var summary: String {
+        switch seats.count {
+        case 0: return "Tap a train to pick a seat. These are sample departures."
+        case 1: return "Seat chosen on one train."
+        default: return "Seats chosen on \(seats.count) trains."
+        }
+    }
+
     func row(at index: Int) -> Row {
         let train = trains[index]
         let seat = seats[train.number]
