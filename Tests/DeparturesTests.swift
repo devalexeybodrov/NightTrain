@@ -26,6 +26,15 @@ final class DeparturesTests: XCTestCase {
         XCTAssertFalse(model.row(at: 0).reserved)
     }
 
+    func testSummaryCountsTrainsRatherThanTaps() {
+        let model = DeparturesViewModel()
+        model.select(2, for: model.trains[0])
+        model.select(4, for: model.trains[0])
+        XCTAssertEqual(model.summary, "Seat chosen on one train.")
+        model.select(1, for: model.trains[1])
+        XCTAssertEqual(model.summary, "Seats chosen on 2 trains.")
+    }
+
     func testNoSeatsLeft() {
         let model = DeparturesViewModel()
         XCTAssertFalse(model.row(at: 3).selectable)
